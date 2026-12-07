@@ -1,0 +1,6 @@
+@GmCampaignManager.Api_HostAddress = http://localhost:5262
+
+GET {{GmCampaignManager.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
