@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="GmManager.Api/GmManager.Api.csproj" />
+  <Project Path="GmManager.Core/GmManager.Core.csproj" />
+  <Project Path="GmManager.Infrastructure/GmManager.Infrastructure.csproj" />
+  <Project Path="GmManager.Tests/GmManager.Tests.csproj" />
+</Solution>
