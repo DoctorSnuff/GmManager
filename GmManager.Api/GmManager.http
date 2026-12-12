@@ -1,6 +1,0 @@
-@GmManager_HostAddress = http://localhost:5168
-
-GET {{GmManager_HostAddress}}/weatherforecast/
-Accept: application/json
-
-###
